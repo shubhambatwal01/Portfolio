@@ -139,11 +139,12 @@ const Navbar = ({ darkMode, setDarkMode }) => {
                 href={resumeUrl}
                 target="_blank"
                 rel="noreferrer"
-                className="flex items-center justify-center gap-2 rounded-xl bg-linear-to-r from-indigo-600 via-violet-600 to-cyan-500 px-4 py-3 text-sm font-semibold text-white shadow-lg"
+                className="flex w-full items-center justify-center gap-2 rounded-xl bg-linear-to-r from-indigo-600 via-violet-600 to-cyan-500 px-4 py-3 text-sm font-semibold text-white shadow-[0_10px_26px_rgba(79,70,229,0.28)] transition-all duration-300 hover:-translate-y-0.5 hover:shadow-[0_16px_34px_rgba(34,211,238,0.25)] active:translate-y-0"
                 onClick={() => setIsMenuOpen(false)}
-              />
-              <Download size={16} />
-              Resume
+              >
+                <Download size={16} />
+                Resume
+              </a>
             </li>
           </ul>
         </div>
